@@ -1,0 +1,69 @@
+/* Aplica Noto Serif a toda la página */
+html, body, * {
+    font-family: 'Noto Serif', serif !important;
+}
+
+body {
+    padding-top: 120px;
+    background: #dfd6c6;
+     font-family: 'Noto Serif', serif !important;
+}
+
+/* Navbar */
+nav {
+    background-color: #d5ffd7;
+}
+
+
+.paper.container {
+    background: #dfd6c6 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.paper {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+
+/* Título principal */
+.article-title {
+    color: #79f0ae;
+    text-shadow: 1px 1px 3px #000000;
+     font-weight: 700 !important; 
+}
+
+/* Subtítulos */
+h2, h3 {
+    color: #79f0ae;
+     text-shadow: 1px 1px 3px #000000;
+}
+
+/* Tarjetas de integrantes */
+.card {
+    background-color: #d5ffd7;
+    border: 2px solid #516ada;
+    box-shadow: 0 3px 6px rgb(0,0,0,0.15);
+}
+
+/* Imágenes */
+img.float-left {
+    margin-right: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 3px solid #5565bb;
+}
+
+/* Listas */
+.list-group-item {
+    background-color: #d5ffd7;
+    border-left: 4px solid #516ada;
+}
+
+/* Footer */
+footer {
+    background-color: #d5ffd7;
+    border-top: 3px solid #516ada;
+}
